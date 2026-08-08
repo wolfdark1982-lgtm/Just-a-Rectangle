@@ -4,8 +4,8 @@ square.style.height = '500px';
 square.style.backgroundColor = 'grey';
 square.style.position = 'absolute';
 document.body.appendChild(square);
-let positionX = 3;
-let positionY = 3;
+let positionX = 0;
+let positionY = 0;
 let speed = 3;
 document.addEventListener('keydown', (event) => {
   if (event.key === 'a' || event.key === 'A') {
